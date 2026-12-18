@@ -176,7 +176,7 @@ def page(path, title, desc, body, current=None, schema=None, crumbs=None, og_img
 <link rel="icon" href="{rel(depth, "assets/favicon.svg")}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{rel(depth, "assets/apple-touch-icon.png")}">
 <link rel="preload" href="{rel(depth, "assets/fonts/archivo-latin-standard-normal.woff2")}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{rel(depth, "assets/styles.css")}?v=4">
+<link rel="stylesheet" href="{rel(depth, "assets/styles.css")}?v=5">
 {ld_html}</head>
 <body>
 {header(depth, current)}
@@ -185,7 +185,7 @@ def page(path, title, desc, body, current=None, schema=None, crumbs=None, og_img
 {body(depth)}
 </main>
 {footer(depth)}
-<script src="{rel(depth, "assets/main.js")}?v=4" defer></script>
+<script src="{rel(depth, "assets/main.js")}?v=5" defer></script>
 </body>
 </html>'''
     fp = os.path.join(OUT, path, "index.html") if path != "404" else os.path.join(OUT, "404.html")
@@ -209,6 +209,7 @@ BIZ = {
     "areaServed": {"@type": "City", "name": "Tartu"},
     "knowsAbout": ["Land Rover hooldus", "Land Rover remont", "Range Rover remont", "Jaguar hooldus", "Jaguar remont", "autodiagnostika"],
     "hasMap": SITE["maps"], "sameAs": [SITE["maps"]],
+    "employee": [{"@type": "Person", "name": m["name"], "jobTitle": m["role"], "telephone": m["phone"], "email": m["email"]} for m in TEAM],
 }
 
 
@@ -724,6 +725,25 @@ def gallery():
          body, current="galerii/", crumbs=[("Galerii", "galerii/")])
 
 
+def team_html(depth):
+    cards = "".join(f'''<article class="member reveal">
+  <img class="member__img" src="{rel(depth, m["img"])}" alt="{esc(m["name"])}, {esc(m["role"].lower())}" width="600" height="600" loading="lazy" decoding="async">
+  <div class="member__body">
+    <h3>{esc(m["name"])}</h3>
+    <p class="member__role">{esc(m["role"])}</p>
+    <ul>
+      <li>{svg_icon("phone")}<a href="{m["phone_href"]}">{m["phone"]}</a></li>
+      <li>{svg_icon("mail")}<a href="mailto:{m["email"]}">{m["email"]}</a></li>
+    </ul>
+  </div>
+</article>''' for m in TEAM)
+    return f'''<section class="sec sec--tight" id="meeskond"><div class="wrap">
+  <div class="sec__head"><p class="eyebrow">Meeskond</p><h2>Meie <em>meeskond</em></h2>
+  <p class="sec__lead">Küsimuste korral võtke ühendust otse meie meeskonnaga.</p></div>
+  <div class="team">{cards}</div>
+</div></section>'''
+
+
 def contact():
     def body(depth):
         return f'''
@@ -734,6 +754,7 @@ def contact():
   <a class="btn btn--line" href="mailto:{SITE["email"]}">{svg_icon("mail")} {SITE["email"]}</a>
   <a class="btn btn--line" href="{SITE["maps"]}" rel="noopener" target="_blank">{svg_icon("pin")} Ava kaardil</a></div>
 </div></section>
+{team_html(depth)}
 {form_html(depth)}'''
     page("kontakt/", "Kontakt ja broneerimine | FullDrive Service Tartu",
          "FullDrive Service, Tähe 118, Tartu. E–R 08:30–17:00, tel +372 5599 3078. Broneeri Land Roveri, Jaguari või muu auto hooldus või remont.",

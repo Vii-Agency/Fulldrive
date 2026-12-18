@@ -262,3 +262,10 @@ GALLERY = [
     ("assets/foto/galerii/defender-kereremont.webp", "Land Rover Defenderi kereremont ja värvimiseks ettevalmistus", 729, 546),
     ("assets/foto/galerii/land-rover-defender-tartu.webp", "Land Rover Defender FullDrive'i töökoja juures", 960, 639),
 ]
+
+TEAM = [
+    dict(name="Martin Henrikson", role="Juhatuse liige", phone="+372 56 883 950", phone_href="tel:+37256883950",
+         email="martin.henrikson02@gmail.com", img="assets/foto/meeskond/martin-henrikson.webp"),
+    dict(name="Alvar Trei", role="Juhatuse liige", phone="+372 55 993 078", phone_href="tel:+37255993078",
+         email="alvar@fulldrive.ee", img="assets/foto/meeskond/alvar-trei.webp"),
+]
