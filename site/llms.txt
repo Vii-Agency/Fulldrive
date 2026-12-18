@@ -1,0 +1,35 @@
+# FullDrive Service
+
+> Land Roveri ja Jaguari hooldusele, diagnostikale ning remondile spetsialiseerunud sõltumatu autotöökoda Tartus (Tähe 118). Lisaks hooldame ja remondime ka teisi automarke. Tegutseme alates 2015. Avatud E–R 08:30–17:00. Tel +372 5599 3078, info@fulldrive.ee.
+
+FullDrive ei ole Land Roveri ega Jaguari ametlik esindus. Land Roveri ja Jaguari töödel kasutatakse tehase diagnostikavahendeid, tehase tehnilisi juhendeid ning on ligipääs elektroonilisele hooldusraamatule.
+
+## Põhisuund
+- [Land Roveri hooldus ja remont Tartus](https://fulldrive.ee/automargid/land-rover/)
+- [Jaguari hooldus ja remont Tartus](https://fulldrive.ee/automargid/jaguar/)
+
+## Teenused
+- [Autodiagnostika](https://fulldrive.ee/teenused/diagnostika/): Veakoodide lugemine ja tõlgendamine, rikke põhjuse tuvastamine.
+- [Autoelektritööd](https://fulldrive.ee/teenused/autoelekter/): Elektrisüsteemi rikete otsimine ja parandamine.
+- [Auto korraline hooldus](https://fulldrive.ee/teenused/auto-hooldus/): Tootja juhiste järgi määratud hooldustööd.
+- [Mootoriõli vahetus](https://fulldrive.ee/teenused/olivahetus/): Õli ja õlifiltri vahetus tootja spetsifikatsiooni järgi.
+- [Auto filtrite vahetus](https://fulldrive.ee/teenused/filtrite-vahetus/): Õhu-, salongi-, kütuse- ja õlifiltrite vahetus.
+- [Auto ostueelne kontroll](https://fulldrive.ee/teenused/ostueelne-kontroll/): Sõiduki tehnilise seisukorra ülevaatus enne ostu.
+- [Mootoriremont](https://fulldrive.ee/teenused/mootoriremont/): Mootori rikete tuvastamine ja remont.
+- [Jõuülekande remont ja hooldus](https://fulldrive.ee/teenused/jouuulekande-remont/): Käigukasti, jaotuskasti ja diferentsiaalide hooldus ning remont.
+- [Veermiku kontroll ja remont](https://fulldrive.ee/teenused/veermiku-remont/): Veermiku seisukorra ja lõtkude kontroll ning remont.
+- [Pidurite kontroll ja remont](https://fulldrive.ee/teenused/piduriremont/): Piduriklotside, ketaste ja pidurisüsteemi kontroll ning remont.
+- [Roolisüsteemi remont](https://fulldrive.ee/teenused/roolisusteemi-remont/): Roolimehhanismi, otste ja roolivõimendi kontroll ning remont.
+- [3D sillastend](https://fulldrive.ee/teenused/sillastend/): Rataste joondamine 3D-sillastendil.
+- [Kliimaseadme hooldus](https://fulldrive.ee/teenused/kliimahooldus/): Kliimaseadme töö ja hooldusvajaduse kontroll.
+- [Auto kliimaseadme täitmine](https://fulldrive.ee/teenused/kliima-taitmine/): Õige külmaaine ja koguse määramine ning täitmine.
+- [Rehvivahetus](https://fulldrive.ee/teenused/rehviteenused/): Rehvide või komplektsete rataste vahetus.
+- [Rehviparandus](https://fulldrive.ee/teenused/rehviparandus/): Rõhukao põhjuse leidmine ja rehvi parandamine.
+- [Rehvide tasakaalustamine](https://fulldrive.ee/teenused/rehvide-tasakaalustamine/): Rehvi ja velje tasakaalu mõõtmine ning korrigeerimine.
+- [Rehvihotell ja rehvide hoiustamine](https://fulldrive.ee/teenused/rehvihotell/): Hooajaväliste rehvide hoiustamine.
+- [Keevitustööd ja kereremont](https://fulldrive.ee/teenused/keevitus-ja-keretood/): Kahjustuste hindamine ja kereremont.
+
+## Muu
+- [Automargid](https://fulldrive.ee/automargid/)
+- [Meist](https://fulldrive.ee/meist/)
+- [Kontakt](https://fulldrive.ee/kontakt/)

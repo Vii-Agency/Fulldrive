@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# AI-otsingud ja kasutaja palvel lugemine: lubatud
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+Sitemap: https://fulldrive.ee/sitemap.xml

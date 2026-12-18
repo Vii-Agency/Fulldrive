@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 460" preserveAspectRatio="xMidYMid meet"><g transform="translate(20 0)">
+<path stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" stroke-opacity=".75" d="M80 292V232q2-26 32-30l124-8 56-72q8-12 26-12h280q24 0 38 18l52 64 28 8q16 5 16 26v66h-76a66 66 0 0 0-132 0H276a66 66 0 0 0-132 0z"/>
+<path stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" stroke-opacity=".5" d="M306 186l40-58h106v58zM470 128h122q14 0 22 12l32 46H470z"/>
+<g stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7" stroke-width="2"><circle cx="210" cy="292" r="54"/><circle cx="590" cy="292" r="54"/></g>
+<g stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35" stroke-width="1.2"><circle cx="210" cy="292" r="30"/><circle cx="590" cy="292" r="30"/><path d="M210 238v108M156 292h108M590 238v108M536 292h108"/></g>
+<g stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35" stroke-width="1"><path d="M80 372h652M80 362v20M732 362v20M210 352v40M590 352v40M40 110h20M40 292h20M50 110v182"/></g>
+<g fill="#5fb8e6" fill-opacity=".55" font-family="monospace" font-size="13" letter-spacing="2"><text x="380" y="398">WHEELBASE</text><text x="20" y="206" transform="rotate(-90 20 206)">H</text></g>
+</g><g transform="translate(880 30)">
+<path stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" stroke-opacity=".75" d="M70 292v-42q2-22 30-28l150-18q80-64 150-72h120q60 4 120 58l72 16q23 6 26 34l2 52h-90a50 50 0 0 0-100 0H270a50 50 0 0 0-100 0z"/>
+<path stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" stroke-opacity=".5" d="M300 198q50-46 104-52h66v52zM486 146h34q46 4 84 48l-118 4z"/>
+<g stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7" stroke-width="2"><circle cx="220" cy="292" r="48"/><circle cx="600" cy="292" r="48"/></g>
+<g stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35" stroke-width="1.2"><circle cx="220" cy="292" r="27"/><circle cx="600" cy="292" r="27"/><path d="M220 244v96M172 292h96M600 244v96M552 292h96"/></g>
+<g stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35" stroke-width="1"><path d="M70 362h670M70 352v20M740 352v20M220 342v40M600 342v40"/></g>
+<g fill="#5fb8e6" fill-opacity=".55" font-family="monospace" font-size="13" letter-spacing="2"><text x="362" y="390">WHEELBASE</text></g>
+</g></svg>

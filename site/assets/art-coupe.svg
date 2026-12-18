@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" preserveAspectRatio="xMidYMid meet"><g transform="translate(0 0)">
+<path stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" stroke-opacity=".75" d="M70 292v-42q2-22 30-28l150-18q80-64 150-72h120q60 4 120 58l72 16q23 6 26 34l2 52h-90a50 50 0 0 0-100 0H270a50 50 0 0 0-100 0z"/>
+<path stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" stroke-opacity=".5" d="M300 198q50-46 104-52h66v52zM486 146h34q46 4 84 48l-118 4z"/>
+<g stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7" stroke-width="2"><circle cx="220" cy="292" r="48"/><circle cx="600" cy="292" r="48"/></g>
+<g stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35" stroke-width="1.2"><circle cx="220" cy="292" r="27"/><circle cx="600" cy="292" r="27"/><path d="M220 244v96M172 292h96M600 244v96M552 292h96"/></g>
+<g stroke="#5fb8e6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".35" stroke-width="1"><path d="M70 362h670M70 352v20M740 352v20M220 342v40M600 342v40"/></g>
+<g fill="#5fb8e6" fill-opacity=".55" font-family="monospace" font-size="13" letter-spacing="2"><text x="362" y="390">WHEELBASE</text></g>
+</g></svg>
