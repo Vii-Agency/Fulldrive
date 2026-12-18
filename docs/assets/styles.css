@@ -415,3 +415,14 @@ h1 em,h2 em,.ftr__big em{font-family:var(--serif);font-style:italic;font-weight:
 .member__img{width:100%;height:auto;aspect-ratio:4/3;object-position:50% 30%}
 .member__body{padding:.4rem .4rem .2rem}
 .team{max-width:820px}
+
+/* uus Jaguari foto: kogu auto */
+.marque:last-child .ph img{object-position:50% 55%}
+@media (max-width:800px){.marque:last-child .ph img{object-position:50% 60%}}
+/* margikaardid: kogu foto laiuses kaardi ülaosas, nii et auto on tervikuna näha */
+.marque{background:#0f1517}
+.marque .ph{inset:0 0 auto 0!important;height:auto;aspect-ratio:1527/789}
+.marque .ph img{object-position:50% 50%!important}
+.marque::before{background:linear-gradient(180deg,rgba(14,19,21,0) 30%,rgba(15,21,23,.75) 55%,#0f1517 72%)}
+@media (max-width:800px){.marque{min-height:auto;padding-top:38%}.marque::before{background:linear-gradient(180deg,rgba(14,19,21,0) 25%,#0f1517 55%)}}
+.marque .ph{-webkit-mask-image:linear-gradient(180deg,#000 65%,transparent);mask-image:linear-gradient(180deg,#000 65%,transparent)}

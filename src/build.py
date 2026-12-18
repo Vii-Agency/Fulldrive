@@ -176,7 +176,7 @@ def page(path, title, desc, body, current=None, schema=None, crumbs=None, og_img
 <link rel="icon" href="{rel(depth, "assets/favicon.svg")}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{rel(depth, "assets/apple-touch-icon.png")}">
 <link rel="preload" href="{rel(depth, "assets/fonts/archivo-latin-standard-normal.woff2")}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{rel(depth, "assets/styles.css")}?v=5">
+<link rel="stylesheet" href="{rel(depth, "assets/styles.css")}?v=6">
 {ld_html}</head>
 <body>
 {header(depth, current)}
@@ -185,7 +185,7 @@ def page(path, title, desc, body, current=None, schema=None, crumbs=None, og_img
 {body(depth)}
 </main>
 {footer(depth)}
-<script src="{rel(depth, "assets/main.js")}?v=5" defer></script>
+<script src="{rel(depth, "assets/main.js")}?v=6" defer></script>
 </body>
 </html>'''
     fp = os.path.join(OUT, path, "index.html") if path != "404" else os.path.join(OUT, "404.html")

@@ -216,7 +216,7 @@ LR = dict(
 
 JAG = dict(
     slug="jaguar", name="Jaguar", gen="Jaguari",
-    img="assets/foto/jaguar.webp", img_alt="Tumehall Jaguar F-TYPE",
+    img="assets/foto/jaguar.webp", img_alt="Must Jaguar F-TYPE",
     lead="FullDrive on Tartu autoteenindus, mille põhisuund on Jaguari ja Land Roveri hooldus, diagnostika ja remont. Kasutame tehase diagnostikavahendeid, tehase tehnilisi juhendeid ja meil on ligipääs elektroonilisele hooldusraamatule.",
     character="Jaguar ühendab sportliku sõiduki tunnetuse ja luksusliku varustuse. Alumiiniumkonstruktsioon, võimsad mootorid ja tihedalt seotud elektroonika eeldavad hooldusel tootja nõuete täpset järgimist.",
     models=[
