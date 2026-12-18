@@ -849,6 +849,7 @@ FullDrive ei ole Land Roveri ega Jaguari ametlik esindus. Land Roveri ja Jaguari
 - [Meist]({D}/meist/)
 - [Kontakt]({D}/kontakt/)
 """)
+    open(os.path.join(OUT, ".nojekyll"), "w").close()
     if not PREVIEW:
         open(os.path.join(OUT, "_redirects"), "w").write("/mustand/  /  301\n")
     print(len(PAGES), "lehte ->", OUT)
